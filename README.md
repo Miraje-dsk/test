@@ -2,6 +2,8 @@
 
 This is a test repository.
 
+![La grande cupola bianca sull'isola, tra mare e nuvole](assets/dome.jpg)
+
 ## La storia del repository "Test"
 
 C'era una volta, in un angolo remoto di un disco rigido, un piccolo repository di nome "Test".
